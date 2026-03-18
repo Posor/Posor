@@ -1,5 +1,5 @@
 # Bienvenue sur mon GitHub !
-## Vous y trouverez tous les projets issus de mon parcours étudiant ainsi que mes travaux personnelles.
+## Vous y trouverez tous les projets issus de mon parcours étudiant ainsi que mes travaux personnels.
 
 Étudiant en école d’ingénieur à **Télécom Saint-Étienne**, je poursuis un cursus en informatique après un double parcours DUT GEII / Cycle préparatoire intégré CITISE. Curieux, polyvalent et impliqué, j’ai eu l’occasion de développer des compétences en **développement web**, **automatisation**, **infrastructure (Ops)** et **gestion de projet**.
 
